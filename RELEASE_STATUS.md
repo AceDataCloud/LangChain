@@ -53,7 +53,7 @@ Each candidate declares version 0.1.0 and builds its own wheel and source distri
 | `langchain-seedream-acedatacloud` | `seedream-v0.1.0` | [SeedreamToolkit](submissions/seedream.md) |
 | `langchain-wan-acedatacloud` | `wan-v0.1.0` | [WanToolkit](submissions/wan.md) |
 
-Use the existing independent publisher once each package has successful main-branch CI. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) accepts published packages after public installation is verified.
+Use the existing independent publisher once each package has successful main-branch CI. Publish and submit Midjourney only after confirming public customer eligibility or obtaining approval for a distribution route. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) accepts published packages after public installation is verified.
 
 ## Independent service publishing
 

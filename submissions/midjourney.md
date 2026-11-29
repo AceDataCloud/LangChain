@@ -1,4 +1,4 @@
-Draft for the LangChain Integration listing form. Submit when version 0.1.0 is publicly installable on PyPI.
+Draft for the LangChain Integration listing form. Before submitting, verify public customer eligibility or an approved distribution route and confirm version 0.1.0 is publicly installable on PyPI.
 
 ### Display or class name
 MidjourneyToolkit
