@@ -1,17 +1,17 @@
-# Current PyPI distributions
+# Current releases and LangChain listings
 
-All eight packages install together in a fresh environment. The [public artifact and LangChain runtime check](https://github.com/AceDataCloud/LangChain/actions/runs/46073698948) checked both distribution hashes, the service artwork, and synchronous and asynchronous native tool entrypoints using controlled HTTP responses. The [ACE Music](https://github.com/langchain-ai/docs/issues/8168) and [Google Search](https://github.com/langchain-ai/docs/issues/8169) directory requests are tracked independently from package publication.
+Each published release below has a wheel and source distribution. The [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists `ChatAceDataCloud`. The [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists five Ace Data Cloud toolkits, including `GPTImageToolkit`.
 
-| Package | PyPI version |
-| --- | --- |
-| `langchain-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acedatacloud/0.1.1/) |
-| `langchain-acemusic-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acemusic-acedatacloud/0.1.1/) |
-| `langchain-suno-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) |
-| `langchain-seedance-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/) |
-| `langchain-happyhorse-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-happyhorse-acedatacloud/0.1.1/) |
-| `langchain-gpt-image-acedatacloud` | [0.1.2](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/) |
-| `langchain-nano-banana-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-nano-banana-acedatacloud/0.1.1/) |
-| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) |
+| Distribution | PyPI release | LangChain entry | Official directory or intake |
+| --- | --- | --- | --- |
+| `langchain-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acedatacloud/0.1.1/) | `ChatAceDataCloud` | [Chat #6839](https://github.com/langchain-ai/docs/pull/6839) |
+| `langchain-gpt-image-acedatacloud` | [0.1.2](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/) | `GPTImageToolkit` | [Tools #6836](https://github.com/langchain-ai/docs/pull/6836) |
+| `langchain-happyhorse-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-happyhorse-acedatacloud/0.1.1/) | `HappyHorseToolkit` | [Tools #6840](https://github.com/langchain-ai/docs/pull/6840) |
+| `langchain-nano-banana-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-nano-banana-acedatacloud/0.1.1/) | `NanoBananaToolkit` | [Tools #6828](https://github.com/langchain-ai/docs/pull/6828) |
+| `langchain-seedance-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/) | `SeedanceToolkit` | [Tools #6896](https://github.com/langchain-ai/docs/pull/6896) |
+| `langchain-suno-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) | `SunoToolkit` | [Tools #6899](https://github.com/langchain-ai/docs/pull/6899) |
+| `langchain-acemusic-acedatacloud` | [0.2.0](https://pypi.org/project/langchain-acemusic-acedatacloud/0.2.0/) | `AceMusicToolkit` | [Open intake #8168](https://github.com/langchain-ai/docs/issues/8168) |
+| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) | `SerpToolkit` | [Open intake #8169](https://github.com/langchain-ai/docs/issues/8169) |
 
 # ACE Music 0.1.0
 
