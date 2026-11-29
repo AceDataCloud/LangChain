@@ -42,6 +42,19 @@ The official [chat](https://docs.langchain.com/oss/python/integrations/chat) and
 
 Default `init_chat_model` support remains unimplemented upstream. Request [#41291](https://github.com/langchain-ai/langchain/issues/41291) was auto-closed for programmatic submission and requires the [official web feature template](https://github.com/langchain-ai/langchain/issues/new?template=feature-request.yml). Do not bypass it with API metadata or another identity. Historical v0.1.0rc1 stays immutable. Paid media-terminal/unique-bill and signup-to-first-call attribution acceptance remain separate.
 
+## Source candidates for Veo, Midjourney, Seedream, and Wan
+
+Each candidate declares version 0.1.0 and builds its own wheel and source distribution. Each uses the existing shared runtime from PyPI. The source guides link to the public API contracts and show one submission followed by querying the same ID.
+
+| Package | GitHub release tag to use after publication | LangChain listing draft |
+| --- | --- | --- |
+| `langchain-veo-acedatacloud` | `veo-v0.1.0` | [VeoToolkit](submissions/veo.md) |
+| `langchain-midjourney-acedatacloud` | `midjourney-v0.1.0` | [MidjourneyToolkit](submissions/midjourney.md) |
+| `langchain-seedream-acedatacloud` | `seedream-v0.1.0` | [SeedreamToolkit](submissions/seedream.md) |
+| `langchain-wan-acedatacloud` | `wan-v0.1.0` | [WanToolkit](submissions/wan.md) |
+
+Use the existing independent publisher once each package has successful main-branch CI. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) accepts published packages after public installation is verified.
+
 ## Independent service publishing
 
 The manually dispatched `Publish one service package` workflow reuses this repository's existing organization `PYPI_TOKEN`. It never runs automatically on push. Supply the service, its exact declared version and a successful `CI` push run ID for the same main-branch commit. It selects only that service's two distributions from the tested Python 3.12 artifact, checks their package metadata and source bytes, uploads without skipping existing versions, and install-verifies the public package. Core and other services are not uploaded. The distribution hashes remain attached to the workflow run; create the matching GitHub release from those exact files and run `Verify published release` with the service selector.

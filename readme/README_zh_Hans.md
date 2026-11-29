@@ -2,7 +2,7 @@
 
 GPT Image 源码版本 0.1.1 补齐 24 个模型和 8 个质量选项；共用运行时仍为 0.1.0。旧默认值兼容与独立安装见 [GPT Image 指南](../packages/gpt-image/readme/README_zh_Hans.md)。
 
-本仓库提供原生 `ChatAceDataCloud` 聊天模型，以及 Suno、Seedance、HappyHorse、GPT Image、Nano Banana、ACE Music 和 Google Search 的独立工具包。
+本仓库提供原生 `ChatAceDataCloud` 聊天模型，以及 Suno、Seedance、HappyHorse、GPT Image、Nano Banana、ACE Music、Google Search、Veo、Midjourney、Seedream 和 Wan 的独立工具包。
 
 ACE Music 工具包可以从仓库源码安装。见[安装和同 ID 查询示例](../packages/acemusic/README.md)。
 
@@ -25,6 +25,10 @@ python -m pip install langchain-acedatacloud==0.1.1
 | HappyHorse by Ace Data Cloud | [独立中文指南](../packages/happyhorse/readme/README_zh_Hans.md) |
 | GPT Image by Ace Data Cloud | [独立中文指南](../packages/gpt-image/readme/README_zh_Hans.md) |
 | Nano Banana by Ace Data Cloud | [独立中文指南](../packages/nano-banana/readme/README_zh_Hans.md) |
+| Veo by Ace Data Cloud | [独立中文指南](../packages/veo/readme/README_zh_Hans.md) |
+| Midjourney by Ace Data Cloud | [独立中文指南](../packages/midjourney/readme/README_zh_Hans.md) |
+| Seedream by Ace Data Cloud | [独立中文指南](../packages/seedream/readme/README_zh_Hans.md) |
+| Wan by Ace Data Cloud | [独立中文指南](../packages/wan/readme/README_zh_Hans.md) |
 
 各独立指南提供普通pip精确版本命令及当前官方目录状态。源码安装可用 `git clone --branch main https://github.com/AceDataCloud/LangChain.git`，`cd LangChain` 后再安装所需目录；main已包含实现。
 

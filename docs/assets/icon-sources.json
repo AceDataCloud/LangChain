@@ -23,5 +23,25 @@
     "service": "nano-banana",
     "source": "https://github.com/AceDataCloud/NanoBananaDify/blob/2703b3ee5cdc293751a15189ed24a0eb94dc3f43/_assets/icon.jpg",
     "local": "packages/nano-banana/icon.jpg"
+  },
+  {
+    "service": "veo",
+    "source": "https://github.com/AceDataCloud/VeoDify/blob/bba7352e46e66b3afd3b038d944003a26436743f/_assets/icon.jpg",
+    "local": "packages/veo/icon.jpg"
+  },
+  {
+    "service": "midjourney",
+    "source": "https://github.com/AceDataCloud/MidjourneyDify/blob/b201468a2a0817f4c7fcb8db7af08fb96ae8569c/_assets/icon.png",
+    "local": "packages/midjourney/icon.png"
+  },
+  {
+    "service": "seedream",
+    "source": "https://github.com/AceDataCloud/SeedreamDify/blob/9a5ddbbfbee624fcdcaa634ef3a78c1152053ae8/_assets/icon.png",
+    "local": "packages/seedream/icon.png"
+  },
+  {
+    "service": "wan",
+    "source": "https://github.com/AceDataCloud/WanDify/blob/df6a5a0b7fc575f2c5305bda394686b66e6c8ca1/_assets/icon.png",
+    "local": "packages/wan/icon.png"
   }
 ]

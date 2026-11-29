@@ -18,6 +18,10 @@ from langchain_core.messages import ToolMessage
         ("happyhorse", "HappyHorse", "/happyhorse/tasks"),
         ("gpt_image", "GPTImage", "/openai/tasks"),
         ("nano_banana", "NanoBanana", "/nano-banana/tasks"),
+        ("veo", "Veo", "/veo/tasks"),
+        ("midjourney", "Midjourney", "/midjourney/tasks"),
+        ("seedream", "Seedream", "/seedream/tasks"),
+        ("wan", "Wan", "/wan/tasks"),
     ],
 )
 def test_native_agent_executes_service_query_and_returns_tool_message(slug, cls, task_path):

@@ -6,7 +6,7 @@ on:
         description: Independently versioned service to publish
         required: true
         type: choice
-        options: [core, acemusic, happyhorse, gpt-image, nano-banana, suno, seedance, serp]
+        options: [core, acemusic, happyhorse, gpt-image, nano-banana, suno, seedance, serp, veo, midjourney, seedream, wan]
       version:
         description: Exact version declared in the selected package
         required: true

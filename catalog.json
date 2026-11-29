@@ -157,6 +157,94 @@
       "publication": "PyPI 0.1.0 stable; fresh install verified",
       "official_listing": null,
       "official_submission": "https://github.com/langchain-ai/docs/issues/8169"
+    },
+    {
+      "slug": "veo",
+      "display_name": "Veo by Ace Data Cloud",
+      "package": "langchain-veo-acedatacloud",
+      "module": "langchain_veo_acedatacloud",
+      "toolkit": "VeoToolkit",
+      "tool_names": [
+        "veo_generate_video",
+        "veo_retrieve_task"
+      ],
+      "endpoint": "/veo/videos",
+      "task_endpoint": "/veo/tasks",
+      "keywords": [
+        "veo",
+        "video"
+      ],
+      "category": "video",
+      "publication": "0.1.0 source candidate",
+      "official_listing": null,
+      "source_version": "0.1.0",
+      "github_release_tag_prefix": "veo-v"
+    },
+    {
+      "slug": "midjourney",
+      "display_name": "Midjourney by Ace Data Cloud",
+      "package": "langchain-midjourney-acedatacloud",
+      "module": "langchain_midjourney_acedatacloud",
+      "toolkit": "MidjourneyToolkit",
+      "tool_names": [
+        "midjourney_generate_image",
+        "midjourney_retrieve_task"
+      ],
+      "endpoint": "/midjourney/imagine",
+      "task_endpoint": "/midjourney/tasks",
+      "keywords": [
+        "midjourney",
+        "image"
+      ],
+      "category": "image",
+      "publication": "0.1.0 source candidate",
+      "official_listing": null,
+      "source_version": "0.1.0",
+      "github_release_tag_prefix": "midjourney-v"
+    },
+    {
+      "slug": "seedream",
+      "display_name": "Seedream by Ace Data Cloud",
+      "package": "langchain-seedream-acedatacloud",
+      "module": "langchain_seedream_acedatacloud",
+      "toolkit": "SeedreamToolkit",
+      "tool_names": [
+        "seedream_generate_image",
+        "seedream_retrieve_task"
+      ],
+      "endpoint": "/seedream/images",
+      "task_endpoint": "/seedream/tasks",
+      "keywords": [
+        "seedream",
+        "image"
+      ],
+      "category": "image",
+      "publication": "0.1.0 source candidate",
+      "official_listing": null,
+      "source_version": "0.1.0",
+      "github_release_tag_prefix": "seedream-v"
+    },
+    {
+      "slug": "wan",
+      "display_name": "Wan by Ace Data Cloud",
+      "package": "langchain-wan-acedatacloud",
+      "module": "langchain_wan_acedatacloud",
+      "toolkit": "WanToolkit",
+      "tool_names": [
+        "wan_generate_video",
+        "wan_retrieve_task"
+      ],
+      "endpoint": "/wan/videos",
+      "task_endpoint": "/wan/tasks",
+      "keywords": [
+        "wan",
+        "video"
+      ],
+      "category": "video",
+      "publication": "0.1.0 source candidate",
+      "official_listing": null,
+      "source_version": "0.1.0",
+      "github_release_tag_prefix": "wan-v"
     }
   ],
   "release": {
