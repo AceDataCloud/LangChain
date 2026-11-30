@@ -175,10 +175,11 @@
         "video"
       ],
       "category": "video",
-      "publication": "0.1.0 source candidate",
+      "publication": "0.1.0 GitHub release",
       "official_listing": null,
       "source_version": "0.1.0",
-      "github_release_tag_prefix": "veo-v"
+      "github_release_tag_prefix": "veo-v",
+      "github_release": "https://github.com/AceDataCloud/LangChain/releases/tag/veo-v0.1.0"
     },
     {
       "slug": "seedream",
@@ -197,10 +198,11 @@
         "image"
       ],
       "category": "image",
-      "publication": "0.1.0 source candidate",
+      "publication": "0.1.0 GitHub release",
       "official_listing": null,
       "source_version": "0.1.0",
-      "github_release_tag_prefix": "seedream-v"
+      "github_release_tag_prefix": "seedream-v",
+      "github_release": "https://github.com/AceDataCloud/LangChain/releases/tag/seedream-v0.1.0"
     },
     {
       "slug": "wan",
@@ -219,10 +221,11 @@
         "video"
       ],
       "category": "video",
-      "publication": "0.1.0 source candidate",
+      "publication": "0.1.0 GitHub release",
       "official_listing": null,
       "source_version": "0.1.0",
-      "github_release_tag_prefix": "wan-v"
+      "github_release_tag_prefix": "wan-v",
+      "github_release": "https://github.com/AceDataCloud/LangChain/releases/tag/wan-v0.1.0"
     }
   ],
   "release": {

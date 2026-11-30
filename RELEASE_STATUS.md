@@ -42,17 +42,17 @@ The official [chat](https://docs.langchain.com/oss/python/integrations/chat) and
 
 Default `init_chat_model` support remains unimplemented upstream. Request [#41291](https://github.com/langchain-ai/langchain/issues/41291) was auto-closed for programmatic submission and requires the [official web feature template](https://github.com/langchain-ai/langchain/issues/new?template=feature-request.yml). Do not bypass it with API metadata or another identity. Historical v0.1.0rc1 stays immutable. Paid media-terminal/unique-bill and signup-to-first-call attribution acceptance remain separate.
 
-## Source candidates for Veo, Seedream, and Wan
+## Author releases for Veo, Seedream, and Wan
 
-Each candidate declares version 0.1.0 and builds its own wheel and source distribution. Each uses the existing shared runtime from PyPI. The source guides link to the public API contracts and show one submission followed by querying the same ID.
+Each independent GitHub release includes a wheel and source distribution. All six files match the artifacts from the [main-branch CI](https://github.com/AceDataCloud/LangChain/actions/runs/46422198498). Separate installs with LangChain 1.5.2 verified same-task retrieval and generation schemas with controlled responses.
 
-| Package | GitHub release tag to use after publication | LangChain listing draft |
+| Package | GitHub release | LangChain listing draft |
 | --- | --- | --- |
-| `langchain-veo-acedatacloud` | `veo-v0.1.0` | [VeoToolkit](submissions/veo.md) |
-| `langchain-seedream-acedatacloud` | `seedream-v0.1.0` | [SeedreamToolkit](submissions/seedream.md) |
-| `langchain-wan-acedatacloud` | `wan-v0.1.0` | [WanToolkit](submissions/wan.md) |
+| `langchain-veo-acedatacloud` | [`veo-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/veo-v0.1.0) | [VeoToolkit](submissions/veo.md) |
+| `langchain-seedream-acedatacloud` | [`seedream-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/seedream-v0.1.0) | [SeedreamToolkit](submissions/seedream.md) |
+| `langchain-wan-acedatacloud` | [`wan-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/wan-v0.1.0) | [WanToolkit](submissions/wan.md) |
 
-Use the existing independent publisher once each package has successful main-branch CI. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) accepts published packages after public installation is verified.
+PyPI publication is pending. The [first Veo upload](https://github.com/AceDataCloud/LangChain/actions/runs/46422468974) returned HTTP 429. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) opens after the packages are publicly installable on PyPI.
 
 ## Independent service publishing
 

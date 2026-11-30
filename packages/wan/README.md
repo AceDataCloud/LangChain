@@ -6,10 +6,10 @@ Submit a Wan video generation request and retrieve the original task through Ace
 
 ## Install
 
-Use Python 3.10+. When the release is available on PyPI, install the exact package version.
+Use Python 3.10+ and install the wheel from the [author release](https://github.com/AceDataCloud/LangChain/releases/tag/wan-v0.1.0).
 
 ```bash
-python -m pip install langchain-wan-acedatacloud==0.1.0
+python -m pip install https://github.com/AceDataCloud/LangChain/releases/download/wan-v0.1.0/langchain_wan_acedatacloud-0.1.0-py3-none-any.whl
 ```
 
 To install from an AceDataCloud/LangChain checkout, run:
