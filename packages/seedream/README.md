@@ -6,10 +6,10 @@ Submit a Seedream image generation request and retrieve the original task throug
 
 ## Install
 
-Use Python 3.10+. When the release is available on PyPI, install the exact package version.
+Use Python 3.10+ and install the wheel from the [author release](https://github.com/AceDataCloud/LangChain/releases/tag/seedream-v0.1.0).
 
 ```bash
-python -m pip install langchain-seedream-acedatacloud==0.1.0
+python -m pip install https://github.com/AceDataCloud/LangChain/releases/download/seedream-v0.1.0/langchain_seedream_acedatacloud-0.1.0-py3-none-any.whl
 ```
 
 To install from an AceDataCloud/LangChain checkout, run:
