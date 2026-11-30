@@ -23,7 +23,6 @@ SERVICES = (
     "seedance",
     "serp",
     "veo",
-    "midjourney",
     "seedream",
     "wan",
 )

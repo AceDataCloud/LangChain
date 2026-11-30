@@ -30,11 +30,6 @@
     "local": "packages/veo/icon.jpg"
   },
   {
-    "service": "midjourney",
-    "source": "https://github.com/AceDataCloud/MidjourneyDify/blob/b201468a2a0817f4c7fcb8db7af08fb96ae8569c/_assets/icon.png",
-    "local": "packages/midjourney/icon.png"
-  },
-  {
     "service": "seedream",
     "source": "https://github.com/AceDataCloud/SeedreamDify/blob/9a5ddbbfbee624fcdcaa634ef3a78c1152053ae8/_assets/icon.png",
     "local": "packages/seedream/icon.png"

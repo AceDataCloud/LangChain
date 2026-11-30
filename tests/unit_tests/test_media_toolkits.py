@@ -5,7 +5,6 @@ import json
 import httpx
 import pytest
 from langchain_acedatacloud import AceAPIClient
-from langchain_midjourney_acedatacloud import MidjourneyToolkit
 from langchain_seedream_acedatacloud import SeedreamToolkit
 from langchain_veo_acedatacloud import VeoToolkit
 from langchain_wan_acedatacloud import WanToolkit
@@ -33,15 +32,6 @@ PROMPT = "A quiet sunrise"
             },
             {"success": True, "data": [{"video_url": VIDEO}]},
             VIDEO,
-        ),
-        (
-            MidjourneyToolkit,
-            "midjourney",
-            "/midjourney/imagine",
-            {"version": "8.2", "mode": "turbo", "hd": True, "quality": "2"},
-            {"version": "8.2", "mode": "turbo", "hd": True, "quality": "2", "action": "generate"},
-            {"success": True, "progress": 100, "image_url": FIRST, "raw_image_url": LAST},
-            FIRST,
         ),
         (
             SeedreamToolkit,
@@ -84,7 +74,7 @@ PROMPT = "A quiet sunrise"
             VIDEO,
         ),
     ],
-    ids=["veo", "midjourney", "seedream", "wan"],
+    ids=["veo", "seedream", "wan"],
 )
 async def test_media_toolkit_submission_pending_and_terminal(
     toolkit_class, slug, path, fields, expected, response, media_url
@@ -149,11 +139,6 @@ async def test_media_toolkit_submission_pending_and_terminal(
             },
         ),
         (
-            MidjourneyToolkit,
-            {"version": "8.1", "mode": "relax"},
-            {"version": "8.1", "mode": "relax", "action": "generate", "hd": False},
-        ),
-        (
             SeedreamToolkit,
             {"size": "2048x2048"},
             {
@@ -207,9 +192,6 @@ def test_other_supported_request_modes(toolkit_class, fields, expected):
         (VeoToolkit, {"model": "veo31-fast-ingredients"}),
         (VeoToolkit, {"image_urls": [FIRST, LAST, FIRST]}),
         (VeoToolkit, {"resolution": "4k"}),
-        (MidjourneyToolkit, {"version": "8.1", "mode": "turbo"}),
-        (MidjourneyToolkit, {"version": "8.1", "quality": "2"}),
-        (MidjourneyToolkit, {"model": "8.2"}),
         (SeedreamToolkit, {"model": "doubao-seedream-5-0-flash-260915", "size": "4K"}),
         (SeedreamToolkit, {"image_urls": ["file:///tmp/image.png"]}),
         (WanToolkit, {"model": "wan2.6-i2v"}),

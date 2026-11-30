@@ -6,7 +6,7 @@ Install `langchain-gpt-image-acedatacloud` to give a LangChain application typed
 
 ## 1. Install
 
-Install [PyPI `langchain-gpt-image-acedatacloud==0.1.2`](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.1/). Official LangChain [listing PR#6836](https://github.com/langchain-ai/docs/pull/6836) is merged and the [public tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists this Toolkit. The shared core dependency stays at 0.1.0; the other service packages are independently versioned.
+Install [PyPI `langchain-gpt-image-acedatacloud==0.1.2`](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/). Pip also installs the shared `langchain-acedatacloud` runtime. The [LangChain tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists `GPTImageToolkit`. [Merged listing #6836](https://github.com/langchain-ai/docs/pull/6836)
 
 ```bash
 python3 -m venv .venv
@@ -67,7 +67,7 @@ print(result["status"], result["terminal"], result["media_urls"])
 
 ## Model and parameter coverage
 
-Version 0.1.1 accepts all 24 model IDs and eight quality values in the reviewed [public generation API](https://platform.acedata.cloud/api/v1/apis/8f01fe72-8a3e-4872-8d8d-330cde179b3a/), including DALL-E 2/3, GPT Image 2.6 variants and Nano Banana 2.1. Quality choices remain model-specific: DALL-E 2 accepts `standard`; DALL-E 3 accepts `standard` or `hd` and requires `n=1`. Unsupported explicit DALL-E values fail before submission.
+Version 0.1.2 accepts all 24 model IDs and eight quality values in the reviewed [public generation API](https://platform.acedata.cloud/api/v1/apis/8f01fe72-8a3e-4872-8d8d-330cde179b3a/), including DALL-E 2/3, GPT Image 2.6 variants and Nano Banana 2.1. Quality choices remain model-specific: DALL-E 2 accepts `standard`; DALL-E 3 accepts `standard` or `hd` and requires `n=1`. Unsupported explicit DALL-E values fail before submission.
 
 For the five models already supported in 0.1.0 (`gpt-image-1`, `gpt-image-1.5`, `gpt-image-2`, `gpt-image-2.5-flare`, `gpt-image-2.5-sunburst`), absent `quality` and `size` retain the existing `auto` defaults. New models omit both fields unless supplied. Explicit `None` omits either field even for an older model. `size="auto"` requests prompt-based canvas selection; an omitted size uses the model's default canvas. Explicit supported values pass through unchanged. This package exposes generation and task lookup; image editing and GIF-specific parameters are not exposed.
 

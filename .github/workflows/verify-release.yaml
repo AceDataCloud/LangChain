@@ -9,7 +9,7 @@ on:
       service:
         description: Optional independently versioned service (blank retains the grouped release)
         type: choice
-        options: ["", "acemusic", "happyhorse", "gpt-image", "nano-banana", "suno", "seedance", "veo", "midjourney", "seedream", "wan"]
+        options: ["", "acemusic", "happyhorse", "gpt-image", "nano-banana", "suno", "seedance", "veo", "seedream", "wan"]
         default: ""
       all_pypi:
         description: Verify all six on PyPI only after they exist

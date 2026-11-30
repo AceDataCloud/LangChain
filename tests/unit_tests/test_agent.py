@@ -19,7 +19,6 @@ from langchain_core.messages import ToolMessage
         ("gpt_image", "GPTImage", "/openai/tasks"),
         ("nano_banana", "NanoBanana", "/nano-banana/tasks"),
         ("veo", "Veo", "/veo/tasks"),
-        ("midjourney", "Midjourney", "/midjourney/tasks"),
         ("seedream", "Seedream", "/seedream/tasks"),
         ("wan", "Wan", "/wan/tasks"),
     ],

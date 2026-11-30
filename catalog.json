@@ -90,7 +90,7 @@
       "category": "image",
       "publication": "PyPI 0.1.2 stable; fresh install verified",
       "official_listing": "https://github.com/langchain-ai/docs/pull/6836 (MERGED; live tools directory verified)",
-      "source_version": "0.1.1",
+      "source_version": "0.1.2",
       "model_contract": "contracts/gpt-image.json"
     },
     {
@@ -134,7 +134,7 @@
         "audio"
       ],
       "category": "music",
-      "publication": "PyPI 0.1.1 stable; fresh install verified",
+      "publication": "PyPI 0.2.0 stable; fresh install verified",
       "official_listing": null,
       "official_submission": "https://github.com/langchain-ai/docs/issues/8168"
     },
@@ -179,28 +179,6 @@
       "official_listing": null,
       "source_version": "0.1.0",
       "github_release_tag_prefix": "veo-v"
-    },
-    {
-      "slug": "midjourney",
-      "display_name": "Midjourney by Ace Data Cloud",
-      "package": "langchain-midjourney-acedatacloud",
-      "module": "langchain_midjourney_acedatacloud",
-      "toolkit": "MidjourneyToolkit",
-      "tool_names": [
-        "midjourney_generate_image",
-        "midjourney_retrieve_task"
-      ],
-      "endpoint": "/midjourney/imagine",
-      "task_endpoint": "/midjourney/tasks",
-      "keywords": [
-        "midjourney",
-        "image"
-      ],
-      "category": "image",
-      "publication": "0.1.0 source candidate; external release pending confirmed public customer eligibility or an approved distribution route",
-      "official_listing": null,
-      "source_version": "0.1.0",
-      "github_release_tag_prefix": "midjourney-v"
     },
     {
       "slug": "seedream",
