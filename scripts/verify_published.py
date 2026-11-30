@@ -3,28 +3,25 @@
 import argparse
 import importlib
 import importlib.metadata
+import json
 import re
 import subprocess
 import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def main() -> None:
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    known_services = {entry["slug"]: entry for entry in catalog["services"]}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", default="0.1.0rc1")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--all-services", action="store_true")
     selection.add_argument(
         "--service",
-        choices=[
-            "core",
-            "acemusic",
-            "happyhorse",
-            "gpt-image",
-            "nano-banana",
-            "suno",
-            "seedance",
-            "serp",
-        ],
+        choices=["core", *known_services],
         help="Verify one independently versioned service; its core dependency is resolved by pip",
     )
     parser.add_argument("--install", choices=["pypi", "github"])
@@ -39,11 +36,15 @@ def main() -> None:
     ]
     if args.all_services or args.service:
         services += [("suno", "Suno"), ("seedance", "Seedance")]
+    selected = known_services.get(args.service)
     if args.service:
-        services += [("acemusic", "AceMusic"), ("serp", "Serp")]
-        services = [
-            (slug, prefix) for slug, prefix in services if slug == args.service.replace("-", "_")
-        ]
+        services = (
+            [(args.service.replace("-", "_"), selected["toolkit"].removesuffix("Toolkit"))]
+            if selected
+            else []
+        )
+    tag_prefix = selected.get("github_release_tag_prefix", "v") if selected else "v"
+    tag = tag_prefix + args.version
     packages = (["langchain-acedatacloud"] if args.service in (None, "core") else []) + [
         "langchain-" + slug.replace("_", "-") + "-acedatacloud" for slug, _ in services
     ]
@@ -52,8 +53,8 @@ def main() -> None:
             [name + "==" + args.version for name in packages]
             if args.install == "pypi"
             else [
-                "https://github.com/AceDataCloud/LangChain/releases/download/v"
-                + args.version
+                "https://github.com/AceDataCloud/LangChain/releases/download/"
+                + tag
                 + "/"
                 + name.replace("-", "_")
                 + "-"

@@ -9,7 +9,7 @@ on:
       service:
         description: Optional independently versioned service (blank retains the grouped release)
         type: choice
-        options: ["", "acemusic", "happyhorse", "gpt-image", "nano-banana", "suno", "seedance"]
+        options: ["", "acemusic", "happyhorse", "gpt-image", "nano-banana", "suno", "seedance", "veo", "seedream", "wan"]
         default: ""
       all_pypi:
         description: Verify all six on PyPI only after they exist
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install all six official release wheels without API requests
+      - name: Install the selected release wheels without API requests
         run: |
           if [ -n "$SERVICE" ]; then
             python scripts/verify_published.py --install github --version "$PACKAGE_VERSION" --service "$SERVICE"
