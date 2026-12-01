@@ -1,17 +1,17 @@
-# Current PyPI distributions
+# Current releases and LangChain listings
 
-All eight packages install together in a fresh environment. The [public artifact and LangChain runtime check](https://github.com/AceDataCloud/LangChain/actions/runs/46073698948) checked both distribution hashes, the service artwork, and synchronous and asynchronous native tool entrypoints using controlled HTTP responses. The [ACE Music](https://github.com/langchain-ai/docs/issues/8168) and [Google Search](https://github.com/langchain-ai/docs/issues/8169) directory requests are tracked independently from package publication.
+Each published release below has a wheel and source distribution. The [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists `ChatAceDataCloud`. The [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists five Ace Data Cloud toolkits, including `GPTImageToolkit`.
 
-| Package | PyPI version |
-| --- | --- |
-| `langchain-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acedatacloud/0.1.1/) |
-| `langchain-acemusic-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acemusic-acedatacloud/0.1.1/) |
-| `langchain-suno-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) |
-| `langchain-seedance-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/) |
-| `langchain-happyhorse-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-happyhorse-acedatacloud/0.1.1/) |
-| `langchain-gpt-image-acedatacloud` | [0.1.2](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/) |
-| `langchain-nano-banana-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-nano-banana-acedatacloud/0.1.1/) |
-| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) |
+| Distribution | PyPI release | LangChain entry | Official directory or intake |
+| --- | --- | --- | --- |
+| `langchain-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acedatacloud/0.1.1/) | `ChatAceDataCloud` | [Chat #6839](https://github.com/langchain-ai/docs/pull/6839) |
+| `langchain-gpt-image-acedatacloud` | [0.1.2](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/) | `GPTImageToolkit` | [Tools #6836](https://github.com/langchain-ai/docs/pull/6836) |
+| `langchain-happyhorse-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-happyhorse-acedatacloud/0.1.1/) | `HappyHorseToolkit` | [Tools #6840](https://github.com/langchain-ai/docs/pull/6840) |
+| `langchain-nano-banana-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-nano-banana-acedatacloud/0.1.1/) | `NanoBananaToolkit` | [Tools #6828](https://github.com/langchain-ai/docs/pull/6828) |
+| `langchain-seedance-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/) | `SeedanceToolkit` | [Tools #6896](https://github.com/langchain-ai/docs/pull/6896) |
+| `langchain-suno-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) | `SunoToolkit` | [Tools #6899](https://github.com/langchain-ai/docs/pull/6899) |
+| `langchain-acemusic-acedatacloud` | [0.2.0](https://pypi.org/project/langchain-acemusic-acedatacloud/0.2.0/) | `AceMusicToolkit` | [Open intake #8168](https://github.com/langchain-ai/docs/issues/8168) |
+| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) | `SerpToolkit` | [Open intake #8169](https://github.com/langchain-ai/docs/issues/8169) |
 
 # ACE Music 0.1.0
 
@@ -41,6 +41,18 @@ The newly published Suno/Seedance files exactly match the already-reviewed stabl
 The official [chat](https://docs.langchain.com/oss/python/integrations/chat) and [tools](https://docs.langchain.com/oss/python/integrations/tools) live pages were read back 2026-10-20. Package downloads and directory badges are not user/revenue figures. Official listing is not default factory registration or featured placement.
 
 Default `init_chat_model` support remains unimplemented upstream. Request [#41291](https://github.com/langchain-ai/langchain/issues/41291) was auto-closed for programmatic submission and requires the [official web feature template](https://github.com/langchain-ai/langchain/issues/new?template=feature-request.yml). Do not bypass it with API metadata or another identity. Historical v0.1.0rc1 stays immutable. Paid media-terminal/unique-bill and signup-to-first-call attribution acceptance remain separate.
+
+## Author releases for Veo, Seedream, and Wan
+
+Each independent GitHub release includes a wheel and source distribution. All six files match the artifacts from the [main-branch CI](https://github.com/AceDataCloud/LangChain/actions/runs/46422198498). Separate installs with LangChain 1.5.2 verified same-task retrieval and generation schemas with controlled responses.
+
+| Package | GitHub release | LangChain listing draft |
+| --- | --- | --- |
+| `langchain-veo-acedatacloud` | [`veo-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/veo-v0.1.0) | [VeoToolkit](submissions/veo.md) |
+| `langchain-seedream-acedatacloud` | [`seedream-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/seedream-v0.1.0) | [SeedreamToolkit](submissions/seedream.md) |
+| `langchain-wan-acedatacloud` | [`wan-v0.1.0`](https://github.com/AceDataCloud/LangChain/releases/tag/wan-v0.1.0) | [WanToolkit](submissions/wan.md) |
+
+PyPI publication is pending. The [first Veo upload](https://github.com/AceDataCloud/LangChain/actions/runs/46422468974) returned HTTP 429. The [LangChain listing form](https://github.com/langchain-ai/docs/issues/new?template=06-integration-submission.yml) opens after the packages are publicly installable on PyPI.
 
 ## Independent service publishing
 

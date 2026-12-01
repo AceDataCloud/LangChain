@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/AceDataCloud/ModelProviderDify/288b218ac94f7afe2b390d41135abcc61d31c057/_assets/icon.png" width="64" height="64" alt="Ace Data Cloud" />
 
-Use `ChatAceDataCloud` for chat and install separate toolkits for Suno, Seedance, HappyHorse, GPT Image, Nano Banana, ACE Music, or Google Search. Ace Data Cloud maintains these integrations.
+Use `ChatAceDataCloud` for chat and install separate toolkits for Suno, Seedance, HappyHorse, GPT Image, Nano Banana, ACE Music, Google Search, Veo, Seedream, or Wan. Ace Data Cloud maintains these integrations.
 
 [简体中文](readme/README_zh_Hans.md) · [Privacy](PRIVACY.md) · [Source](https://github.com/AceDataCloud/LangChain)
 
@@ -22,6 +22,9 @@ Use Python 3.10+ in a virtual environment. Each service package installs only it
 | HappyHorse by Ace Data Cloud | [`langchain-happyhorse-acedatacloud`](https://pypi.org/project/langchain-happyhorse-acedatacloud/) | [happyhorse](packages/happyhorse/README.md) |
 | GPT Image by Ace Data Cloud | [`langchain-gpt-image-acedatacloud`](https://pypi.org/project/langchain-gpt-image-acedatacloud/) | [gpt-image](packages/gpt-image/README.md) |
 | Nano Banana by Ace Data Cloud | [`langchain-nano-banana-acedatacloud`](https://pypi.org/project/langchain-nano-banana-acedatacloud/) | [nano-banana](packages/nano-banana/README.md) |
+| Veo by Ace Data Cloud | [`langchain-veo-acedatacloud` 0.1.0](https://github.com/AceDataCloud/LangChain/releases/tag/veo-v0.1.0) | [Veo](packages/veo/README.md) |
+| Seedream by Ace Data Cloud | [`langchain-seedream-acedatacloud` 0.1.0](https://github.com/AceDataCloud/LangChain/releases/tag/seedream-v0.1.0) | [Seedream](packages/seedream/README.md) |
+| Wan by Ace Data Cloud | [`langchain-wan-acedatacloud` 0.1.0](https://github.com/AceDataCloud/LangChain/releases/tag/wan-v0.1.0) | [Wan](packages/wan/README.md) |
 
 ```bash
 python3 -m venv .venv

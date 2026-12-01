@@ -22,6 +22,9 @@ SERVICES = (
     "suno",
     "seedance",
     "serp",
+    "veo",
+    "seedream",
+    "wan",
 )
 
 

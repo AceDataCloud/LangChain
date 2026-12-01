@@ -13,7 +13,7 @@ langchain-gpt-image-acedatacloud
 ### npm package name
 
 ### Docs URL
-https://github.com/AceDataCloud/LangChain/tree/codex/native-provider-service-toolkits/packages/gpt-image
+https://github.com/AceDataCloud/LangChain/tree/main/packages/gpt-image
 
 ### Source repository
 AceDataCloud/LangChain
@@ -24,6 +24,6 @@ Image generation submission and same-ID task retrieval tools provided by Ace Dat
 ### Capability flags (optional)
 
 ### Confirmations
-- [ ] The package is already published on PyPI and/or npm.
+- [x] The package is already published on PyPI and/or npm.
 
-Do not submit until the registry package and main docs are publicly installable. AI-assisted contribution, manually reviewed and offline tested; no new paid live call claimed.
+The original request was accepted and appears as `GPTImageToolkit` in the LangChain tools directory. [Original issue #6811](https://github.com/langchain-ai/docs/issues/6811) · [Merged listing #6836](https://github.com/langchain-ai/docs/pull/6836) · [Public tools directory](https://docs.langchain.com/oss/python/integrations/tools)
