@@ -135,7 +135,7 @@
       ],
       "category": "music",
       "publication": "PyPI 0.2.0 stable; fresh install verified",
-      "official_listing": null,
+      "official_listing": "https://github.com/langchain-ai/docs/pull/8215 (MERGED; live tools directory verified)",
       "official_submission": "https://github.com/langchain-ai/docs/issues/8168"
     },
     {
@@ -155,7 +155,7 @@
       ],
       "category": "search",
       "publication": "PyPI 0.1.0 stable; fresh install verified",
-      "official_listing": null,
+      "official_listing": "https://github.com/langchain-ai/docs/pull/8224 (MERGED; live tools directory verified)",
       "official_submission": "https://github.com/langchain-ai/docs/issues/8169"
     },
     {

@@ -27,4 +27,4 @@ Video generation submission and same-ID task retrieval tools provided by Ace Dat
 - [x] The package is already published on PyPI and/or npm.
 
 
-Submitted once after public pip installation: https://github.com/langchain-ai/docs/issues/6878 . Version0.1.0, pending review. Do not create duplicate submissions.
+Original request: https://github.com/langchain-ai/docs/issues/6878 . The listing merged in https://github.com/langchain-ai/docs/pull/6896 .

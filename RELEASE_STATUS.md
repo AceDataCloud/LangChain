@@ -1,8 +1,8 @@
 # Current releases and LangChain listings
 
-Each published release below has a wheel and source distribution. The [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists `ChatAceDataCloud`. The [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists five Ace Data Cloud toolkits, including `GPTImageToolkit`.
+Each published release below has a wheel and source distribution. The [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists `ChatAceDataCloud`. The [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists seven Ace Data Cloud toolkits, including `GPTImageToolkit`.
 
-| Distribution | PyPI release | LangChain entry | Official directory or intake |
+| Distribution | PyPI release | LangChain entry | Official listing PR |
 | --- | --- | --- | --- |
 | `langchain-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-acedatacloud/0.1.1/) | `ChatAceDataCloud` | [Chat #6839](https://github.com/langchain-ai/docs/pull/6839) |
 | `langchain-gpt-image-acedatacloud` | [0.1.2](https://pypi.org/project/langchain-gpt-image-acedatacloud/0.1.2/) | `GPTImageToolkit` | [Tools #6836](https://github.com/langchain-ai/docs/pull/6836) |
@@ -10,18 +10,18 @@ Each published release below has a wheel and source distribution. The [chat dire
 | `langchain-nano-banana-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-nano-banana-acedatacloud/0.1.1/) | `NanoBananaToolkit` | [Tools #6828](https://github.com/langchain-ai/docs/pull/6828) |
 | `langchain-seedance-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/) | `SeedanceToolkit` | [Tools #6896](https://github.com/langchain-ai/docs/pull/6896) |
 | `langchain-suno-acedatacloud` | [0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) | `SunoToolkit` | [Tools #6899](https://github.com/langchain-ai/docs/pull/6899) |
-| `langchain-acemusic-acedatacloud` | [0.2.0](https://pypi.org/project/langchain-acemusic-acedatacloud/0.2.0/) | `AceMusicToolkit` | [Open intake #8168](https://github.com/langchain-ai/docs/issues/8168) |
-| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) | `SerpToolkit` | [Open intake #8169](https://github.com/langchain-ai/docs/issues/8169) |
+| `langchain-acemusic-acedatacloud` | [0.2.0](https://pypi.org/project/langchain-acemusic-acedatacloud/0.2.0/) | `AceMusicToolkit` | [Tools #8215](https://github.com/langchain-ai/docs/pull/8215) |
+| `langchain-serp-acedatacloud` | [0.1.0](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) | `SerpToolkit` | [Tools #8224](https://github.com/langchain-ai/docs/pull/8224) |
 
 # ACE Music 0.1.0
 
-The [PyPI release](https://pypi.org/project/langchain-acemusic-acedatacloud/0.1.0/) offers a wheel and source distribution. A [clean Python 3.12 install](https://github.com/AceDataCloud/LangChain/actions/runs/46068069852) verified the native toolkit with LangChain Core, including synchronous and asynchronous retrieval using controlled responses. By default `get_tools()` exposes `acemusic_retrieve_task`. Generation requires `include_generation=True`. The [LangChain docs request](https://github.com/langchain-ai/docs/issues/8168) tracks the separate directory review.
+The [PyPI release](https://pypi.org/project/langchain-acemusic-acedatacloud/0.1.0/) offers a wheel and source distribution. A [clean Python 3.12 install](https://github.com/AceDataCloud/LangChain/actions/runs/46068069852) verified the native toolkit with LangChain Core, including synchronous and asynchronous retrieval using controlled responses. By default `get_tools()` exposes `acemusic_retrieve_task`. Generation requires `include_generation=True`. The [original request](https://github.com/langchain-ai/docs/issues/8168) led to the merged [tools listing](https://github.com/langchain-ai/docs/pull/8215).
 
 # GPT Image 0.1.1 contract update
 
 The GPT Image service package independently advances to 0.1.1 with 24 model IDs, eight quality values and DALL-E parameter validation. Core and the other four services retain 0.1.0. Existing five-model defaults are preserved; newly supported models omit optional quality/size unless supplied. The shared HTTP/task runtime is unchanged. Source validation is offline; publication and paid image acceptance are separate steps. The release verification workflow accepts `service=gpt-image` to install this exact independent version from PyPI and GitHub.
 
-# Release status — 2026-10-20
+# Initial stable release — 2026-10-20
 
 Source PRs #1/#2/#3 are merged. Stable [v0.1.0](https://github.com/AceDataCloud/LangChain/releases/tag/v0.1.0) contains six wheel/source packages. **All six packages now also exist on PyPI at 0.1.0 with both wheel and source archive.** Historical 429 creation-quota failures are resolved for these packages; no repeated upload or replacement account was used.
 
@@ -31,8 +31,8 @@ Source PRs #1/#2/#3 are merged. Stable [v0.1.0](https://github.com/AceDataCloud/
 | langchain-happyhorse-acedatacloud | wheel+sdist published | [PR#6840 merged](https://github.com/langchain-ai/docs/pull/6840), public tools directory verified |
 | langchain-gpt-image-acedatacloud | wheel+sdist published | [PR#6836 merged](https://github.com/langchain-ai/docs/pull/6836), public tools directory verified |
 | langchain-nano-banana-acedatacloud | wheel+sdist published | [PR#6828 merged](https://github.com/langchain-ai/docs/pull/6828), public tools directory verified |
-| langchain-suno-acedatacloud | wheel+sdist published 2026-10-20 | [listing request#6877](https://github.com/langchain-ai/docs/issues/6877), pending |
-| langchain-seedance-acedatacloud | wheel+sdist published 2026-10-20 | [listing request#6878](https://github.com/langchain-ai/docs/issues/6878), pending |
+| langchain-suno-acedatacloud | wheel+sdist published 2026-10-20 | [Tools #6899](https://github.com/langchain-ai/docs/pull/6899) |
+| langchain-seedance-acedatacloud | wheel+sdist published 2026-10-20 | [Tools #6896](https://github.com/langchain-ai/docs/pull/6896) |
 
 The newly published Suno/Seedance files exactly match the already-reviewed stable GitHub artifacts and source commit `04dcc0bc9e9b90d73a48ce2ee150c88de6c6d85d`. Upload was serial through the existing authorized publisher; all four upload responses were HTTP200, no429/Retry-After. Previously public packages were not re-uploaded.
 

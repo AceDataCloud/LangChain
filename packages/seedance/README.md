@@ -6,7 +6,7 @@ Install `langchain-seedance-acedatacloud` to give a LangChain application typed 
 
 ## 1. Install
 
-Install [PyPI `langchain-seedance-acedatacloud==0.1.1`](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.0/). Stable wheel and source archive are public. Official LangChain [listing request#6878](https://github.com/langchain-ai/docs/issues/6878) is pending; do not treat the request as approval. Fresh ordinary pip installation and query-tool loading are [verified](https://github.com/AceDataCloud/LangChain/actions/runs/39321983859).
+Install [PyPI `langchain-seedance-acedatacloud==0.1.1`](https://pypi.org/project/langchain-seedance-acedatacloud/0.1.1/). The [LangChain tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists `SeedanceToolkit`. [Merged listing #6896](https://github.com/langchain-ai/docs/pull/6896)
 
 ```bash
 python3 -m venv .venv
