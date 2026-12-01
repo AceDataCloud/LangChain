@@ -16,7 +16,7 @@ Use Python 3.10+ in a virtual environment. Each service package installs only it
 | --- | --- | --- |
 | Ace chat model | [`langchain-acedatacloud`](https://pypi.org/project/langchain-acedatacloud/) | [Chat model](#chat-without-a-custom-base-url) |
 | ACE Music | [`langchain-acemusic-acedatacloud`](https://pypi.org/project/langchain-acemusic-acedatacloud/) | [ACE Music guide](https://github.com/AceDataCloud/LangChain/tree/main/packages/acemusic) |
-| Google Search | `langchain-serp-acedatacloud` | [Google Search guide](https://github.com/AceDataCloud/LangChain/tree/main/packages/serp) |
+| Google Search | [`langchain-serp-acedatacloud`](https://pypi.org/project/langchain-serp-acedatacloud/0.1.0/) | [Google Search guide](https://github.com/AceDataCloud/LangChain/tree/main/packages/serp) |
 | Suno by Ace Data Cloud | [`langchain-suno-acedatacloud`](https://pypi.org/project/langchain-suno-acedatacloud/) | [suno](https://github.com/AceDataCloud/LangChain/blob/main/packages/suno/README.md) |
 | Seedance by Ace Data Cloud | [`langchain-seedance-acedatacloud`](https://pypi.org/project/langchain-seedance-acedatacloud/) | [seedance](https://github.com/AceDataCloud/LangChain/blob/main/packages/seedance/README.md) |
 | HappyHorse by Ace Data Cloud | [`langchain-happyhorse-acedatacloud`](https://pypi.org/project/langchain-happyhorse-acedatacloud/) | [happyhorse](https://github.com/AceDataCloud/LangChain/blob/main/packages/happyhorse/README.md) |
@@ -115,8 +115,8 @@ python -m twine check dist/*
 The repository is a single source for shared transport/task behavior. Packages have independent identities, service names, schemas and listing materials. The [LangChain integration process](https://docs.langchain.com/oss/python/contributing/integrations-langchain) requires published packages and a listing issue; see `submissions/` for reviewable forms. No unsolicited manual listing PR or promotional message is sent.
 
 
-## Official discovery (2026-10-20)
+## Official LangChain directories
 
-LangChain's [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists ChatAceDataCloud, and its [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists HappyHorseToolkit, GPTImageToolkit and NanoBananaToolkit. The official listing PRs are merged: [chat #6839](https://github.com/langchain-ai/docs/pull/6839), [HappyHorse #6840](https://github.com/langchain-ai/docs/pull/6840), [GPT Image #6836](https://github.com/langchain-ai/docs/pull/6836), [Nano Banana #6828](https://github.com/langchain-ai/docs/pull/6828).
+The [chat directory](https://docs.langchain.com/oss/python/integrations/chat) lists `ChatAceDataCloud` ([#6839](https://github.com/langchain-ai/docs/pull/6839)). The [tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists `GPTImageToolkit`, `HappyHorseToolkit`, `NanoBananaToolkit`, `SeedanceToolkit`, `SunoToolkit`, `AceMusicToolkit`, and `SerpToolkit`. See the [release and listing table](https://github.com/AceDataCloud/LangChain/blob/main/RELEASE_STATUS.md) for each package and merged listing.
 
-New independent packages are published and install-verified, with listing requests pending: [Suno #6877](https://github.com/langchain-ai/docs/issues/6877), [Seedance #6878](https://github.com/langchain-ai/docs/issues/6878). These requests are not yet official listings. Default Provider request [#41291](https://github.com/langchain-ai/langchain/issues/41291) remains a separate official-web-template step; do not bypass it through an API or claim factory registration from a docs listing.
+Use the `ChatAceDataCloud` class directly. Support for selecting `acedatacloud` through `init_chat_model` would require a separate upstream feature request. [Original request](https://github.com/langchain-ai/langchain/issues/41291)

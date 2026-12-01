@@ -73,4 +73,6 @@ print([tool.name for tool in kit.get_tools()])  # 默认仅查询，不发网络
 
 401 检查原始 Key 和环境变量；403 检查余额、权限、有效期和 API 限制；429 降低并发；超时或 5xx 先查原任务与[使用历史](https://platform.acedata.cloud/console/usages?utm_source=github&utm_medium=referral&utm_campaign=evergreen)再决定是否重发。用量 tokens 不是实际扣费 Credits；安装数不是收入。当前没有新增付费 live 证明或增长数据。
 
-本集成是开发者 Python 入口，不新增图形聊天按钮。五项服务的英文专属教程在 `packages/`，包含精确工具名、路径、安装和查询示例。官方目录遵循“先发包，再 listing issue，由维护者触发”的流程；准备材料在 `submissions/`。
+本集成是开发者 Python 入口，不新增图形聊天按钮。各项服务的独立教程在 `packages/`，包含精确工具名、路径、安装和查询示例。官方目录遵循“先发包，再 listing issue，由维护者触发”的流程；准备材料在 `submissions/`。
+
+[LangChain 聊天目录](https://docs.langchain.com/oss/python/integrations/chat)已收录 `ChatAceDataCloud`。[LangChain 工具目录](https://docs.langchain.com/oss/python/integrations/tools)已收录 GPT Image、HappyHorse、Nano Banana、Seedance、Suno、ACE Music 和 Google Search。各包版本和官方收录 PR 见[发行记录](../RELEASE_STATUS.md)。

@@ -4,7 +4,7 @@
 
 ## 1. 安装正确的正式包
 
-源码已合入main，**0.1.0正式版wheel和源码包已在PyPI／GitHub公开**，下方普通pip命令可直接安装。[官方目录申请#6877](https://github.com/langchain-ai/docs/issues/6877)刚提交待审核，不能当官方收录。[干净runner安装验收](https://github.com/AceDataCloud/LangChain/actions/runs/39321983859)已成功；官方默认Provider/精选另验。
+[PyPI 0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) 提供正式 wheel 和源码包。[LangChain 官方工具目录](https://docs.langchain.com/oss/python/integrations/tools)已收录 `SunoToolkit`。[收录 PR #6899](https://github.com/langchain-ai/docs/pull/6899)
 
 Python 3.10或更新版本，先创建独立环境：
 
