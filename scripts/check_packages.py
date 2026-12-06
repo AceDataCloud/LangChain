@@ -9,8 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 catalog = json.loads((ROOT / "catalog.json").read_text())
 names = []
 for path in sorted((ROOT / "packages").glob("*/pyproject.toml")):
-    data = tomllib.loads(path.read_text())["project"]
-    assert (path.parent / data["readme"]).is_file()
+    config = tomllib.loads(path.read_text())
+    data = config["project"]
+    if "readme" in data.get("dynamic", []):
+        fragments = config["tool"]["hatch"]["metadata"]["hooks"]["fancy-pypi-readme"]["fragments"]
+        assert all((path.parent / fragment["path"]).is_file() for fragment in fragments)
+    else:
+        assert (path.parent / data["readme"]).is_file()
     assert (path.parent / "LICENSE").is_file()
     names.append(data["name"])
 assert len(names) == len(set(names)) == 1 + len(catalog["services"])
