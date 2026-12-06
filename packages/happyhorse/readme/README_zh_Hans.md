@@ -24,9 +24,7 @@ Windows PowerShell用 `.venv\Scripts\Activate.ps1` 激活；安装命令可以�
 
 ![真实控制台历史截图：复制Key或进入管理，凭据已遮挡](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![真实控制台历史截图：创建独立Key，图中Dify tutorial为历史名称](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-两图来源 [SunoDify固定commit](https://github.com/AceDataCloud/SunoDify/tree/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial)，2026-10-18复用核验；原截图日期／UI版本未标注。创建图中的 `Dify tutorial` 是历史示例名，实际填写 `LangChain HappyHorse`。它们只说明Ace取Key，不冒充LangChain界面或本次调用。
+上图来源 [SunoDify固定commit](https://github.com/AceDataCloud/SunoDify/tree/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial)，2026-10-18复用核验；原截图日期／UI版本未标注。它只说明Ace取Key，不冒充LangChain界面或本次调用。
 
 只复制原始Token，不带 `Bearer `、引号、空格或截图遮挡字符。`platform-...` 是账户管理Token，不能替代生成应用Key。密钥不应出现在模型提示词、代码提交或共享工作流里。
 
