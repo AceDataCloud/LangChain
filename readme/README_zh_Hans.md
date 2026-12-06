@@ -37,9 +37,7 @@ python -m pip install langchain-acedatacloud==0.1.1
 
 ![复制已遮挡的应用密钥或进入管理](../docs/assets/get-api-key-en.png)
 
-![创建独立命名密钥](../docs/assets/create-api-key-en.png)
-
-创建图中仍显示历史名称 `Dify tutorial`，实际请填写 `LangChain <服务名>`。上图为真实 Ace 控制台历史截图，来源 SunoDify 固定版本，2026-10-18 复用，真实密钥已遮挡；不是 LangChain 界面图。只复制原始 Token，不含 Bearer、引号或遮挡字符。`platform-...` 管理 Token 不能用于生成。
+上图为真实 Ace 控制台历史截图，来源 SunoDify 固定版本，2026-10-18 复用，真实密钥已遮挡；不是 LangChain 界面图。只复制原始 Token，不含 Bearer、引号或遮挡字符。`platform-...` 管理 Token 不能用于生成。
 
 ```bash
 export ACEDATACLOUD_API_TOKEN='你的应用 Key'
