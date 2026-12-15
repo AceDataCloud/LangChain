@@ -13,9 +13,15 @@ from pydantic import BaseModel, Field
 
 class SunoInput(StrictInput):
     prompt: str = Field(min_length=1, description="Describe the music to generate.")
-    model: Literal["chirp-v6", "chirp-v6-wild", "chirp-v6-mini", "chirp-v5-5", "chirp-v5"] = (
-        "chirp-v6"
-    )
+    model: Literal[
+        "chirp-v6",
+        "chirp-v6-wild",
+        "chirp-v6-mini",
+        "chirp-v6.1",
+        "chirp-v6.1-wild",
+        "chirp-v5-5",
+        "chirp-v5",
+    ] = "chirp-v6"
     instrumental: bool = True
     duration: int | None = Field(default=None, ge=10, le=360)
 

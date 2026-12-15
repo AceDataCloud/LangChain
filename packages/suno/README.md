@@ -4,6 +4,8 @@
 
 Install `langchain-suno-acedatacloud` to give a LangChain application typed **Suno by Ace Data Cloud** tools. This is an Ace-provided integration, not an official client of the service brand. It does not install the other four service modules. [中文](readme/README_zh_Hans.md) · [Privacy](https://github.com/AceDataCloud/LangChain/blob/main/PRIVACY.md).
 
+Set the song generation `model` to `chirp-v6.1` for standard V6.1 or `chirp-v6.1-wild` for variations in style and instrumentation.
+
 ## 1. Install
 
 Install [PyPI `langchain-suno-acedatacloud==0.1.1`](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/). The [LangChain tools directory](https://docs.langchain.com/oss/python/integrations/tools) lists `SunoToolkit`. [Merged listing #6899](https://github.com/langchain-ai/docs/pull/6899)

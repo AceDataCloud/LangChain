@@ -2,6 +2,8 @@
 
 这个独立工具包把Suno的文本生成提交和同任务查询加入LangChain应用，由Ace Data Cloud提供，非服务品牌官方客户端。只安装本项服务及共用运行时，不带入其他四服务模块。[English](../README.md) · [发布状态](https://github.com/AceDataCloud/LangChain/blob/main/RELEASE_STATUS.md)。
 
+在歌曲生成的 `model` 参数中选择 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 1. 安装正确的正式包
 
 [PyPI 0.1.1](https://pypi.org/project/langchain-suno-acedatacloud/0.1.1/) 提供正式 wheel 和源码包。[LangChain 官方工具目录](https://docs.langchain.com/oss/python/integrations/tools)已收录 `SunoToolkit`。[收录 PR #6899](https://github.com/langchain-ai/docs/pull/6899)
